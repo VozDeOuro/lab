@@ -1,0 +1,2 @@
+# Apache/PHP error log - this file will be populated during the Red Team exercise
+# This log will contain SQL injection attempts, failed logins, and file upload events

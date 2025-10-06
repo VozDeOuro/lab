@@ -1,0 +1,18 @@
+{
+  "alert_id": "EDR-45-1991",
+  "timestamp": "2025-10-03T00:15:32Z",
+  "hostname": "web-server-01",
+  "severity": "High",
+  "rule_name": "New PHP File Created in Uploads Directory",
+  "file_path": "/var/www/html/uploads/shell.php",
+  "process_name": "apache2",
+  "detection_method": "File System Monitor",
+  "file_size": "29 bytes",
+  "file_hash": "a1b2c3d4e5f6789012345678901234567890abcd",
+  "user_context": "www-data",
+  "additional_info": {
+    "file_extension": ".php",
+    "created_via": "HTTP POST upload",
+    "parent_process": "/usr/sbin/apache2"
+  }
+}

@@ -1,0 +1,22 @@
+<?php
+// Robots.txt - often accessed by crawlers and scanners
+header('Content-Type: text/plain');
+
+error_log("robots.txt accessed from IP: " . $_SERVER['REMOTE_ADDR'] . " User-Agent: " . $_SERVER['HTTP_USER_AGENT']);
+
+echo "User-agent: *
+Disallow: /admin/
+Disallow: /private/
+Disallow: /backup/
+Disallow: /config/
+Disallow: /login.php
+Disallow: /dashboard.php
+Disallow: /upload.php
+Allow: /
+
+# Employee access
+# Login: /login.php
+
+Sitemap: http://localhost/sitemap.xml
+";
+?>
